@@ -1,10 +1,4 @@
 # Project 2: REST API with Spring Boot
-
-**Student:** Azema Esenbekova  
-**ID:** 73299  
-**University:** Vistula University  
-
-
 ---
 
 ### What I did in this project:
